@@ -122,7 +122,7 @@
           "type": "single_choice",
           "content": "<p>下列關於加減法的敘述，哪一個是<strong>錯</strong>的？</p><p>A. 加法符合交換律：$a + b = b + a$</p><p>B. 加法符合結合律：$(a + b) + c = a + (b + c)$</p><p>C. 減法符合交換律：$a - b = b - a$</p><p>D. 若 $a + b = c$，則 $c - a = b$</p>",
           "answer": "C",
-          "explanation": "<p>A、B、D 都正確（加法律與加減互逆）。<strong>C 錯誤</strong>：減法<strong>沒有</strong>交換律。例如 $7 - 3 = 4$，但 $3 - 7$ 在整數內不夠減；即使能算，結果也不會相等。答案 C。</p>"
+          "explanation": "<p>A、B、D 都正確（加法律與加減互逆）。<strong>C 錯誤</strong>：減法<strong>沒有</strong>交換律。例如 $7 - 3 = 4$，但 $3 - 7$ 在整數內不夠減；即使能算，一般結果也不相等。答案 C。</p>"
         },
         {
           "id": "g4a_ch1_2_q15",

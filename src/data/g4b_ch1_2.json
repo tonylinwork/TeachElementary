@@ -1,6 +1,6 @@
 {
   "title": "小四下 1-2 分數的加減法",
-  "summary": "<ul><li><strong>同分母分數的加法</strong>：分母相同 $\\to$ 分母不變，<strong>只把分子相加</strong>。例：$\\dfrac{2}{7} + \\dfrac{3}{7} = \\dfrac{2 + 3}{7} = \\dfrac{5}{7}$。可以想成「$2$ 個 $\\dfrac{1}{7}$ 加 $3$ 個 $\\dfrac{1}{7}$，等於 $5$ 個 $\\dfrac{1}{7}$」。</li><li><strong>同分母分數的減法</strong>：分母不變，分子相減。例：$\\dfrac{6}{9} - \\dfrac{2}{9} = \\dfrac{4}{9}$。</li><li><strong>整數與分數互換</strong>：$1 = \\dfrac{n}{n}$，可隨需要寫成任何分母。例：$1 - \\dfrac{2}{5} = \\dfrac{5}{5} - \\dfrac{2}{5} = \\dfrac{3}{5}$。</li><li><strong>帶分數加法</strong>：整數加整數、分數加分數；如果分數部分相加 $\\geq 1$，要「<strong>進位</strong>」到整數。例：$1\\dfrac{2}{5} + 2\\dfrac{4}{5} = (1+2) + \\dfrac{6}{5} = 3 + 1\\dfrac{1}{5} = 4\\dfrac{1}{5}$。</li><li><strong>帶分數減法</strong>：分數不夠減時要「<strong>借位</strong>」，把整數借 $1$ 化成 $\\dfrac{分母}{分母}$ 給分數。例：$3\\dfrac{1}{4} - 1\\dfrac{3}{4}$：$\\dfrac{1}{4}$ 不夠減 $\\dfrac{3}{4}$，借 $1 = \\dfrac{4}{4}$ $\\to 2\\dfrac{5}{4} - 1\\dfrac{3}{4} = 1\\dfrac{2}{4} = 1\\dfrac{1}{2}$。</li><li><strong>應用與化簡</strong>：算完先化成最簡分數，若是假分數可再化成帶分數。應用題要先讀懂「合起來」（加）還是「剩下／差」（減）。</li></ul>",
+  "summary": "<ul><li><strong>同分母分數的加法</strong>：分母相同 $\\to$ 分母不變，<strong>只把分子相加</strong>。例：$\\dfrac{2}{7} + \\dfrac{3}{7} = \\dfrac{2 + 3}{7} = \\dfrac{5}{7}$。可以想成「$2$ 個 $\\dfrac{1}{7}$ 加 $3$ 個 $\\dfrac{1}{7}$，等於 $5$ 個 $\\dfrac{1}{7}$」。</li><li><strong>同分母分數的減法</strong>：分母不變，分子相減。例：$\\dfrac{6}{9} - \\dfrac{2}{9} = \\dfrac{4}{9}$。</li><li><strong>整數與分數互換</strong>：$1 = \\dfrac{n}{n}$，可隨需要寫成任何分母。例：$1 - \\dfrac{2}{5} = \\dfrac{5}{5} - \\dfrac{2}{5} = \\dfrac{3}{5}$。</li><li><strong>帶分數加法</strong>：整數加整數、分數加分數；如果分數部分相加 $\\geq 1$，要「<strong>進位</strong>」到整數。例：$1\\dfrac{2}{5} + 2\\dfrac{4}{5} = (1+2) + \\dfrac{6}{5} = 3 + 1\\dfrac{1}{5} = 4\\dfrac{1}{5}$。</li><li><strong>帶分數減法</strong>：分數不夠減時要「<strong>借位</strong>」，把整數借 $1$ 化成 $\\dfrac{\\text{分母}}{\\text{分母}}$ 給分數。例：$3\\dfrac{1}{4} - 1\\dfrac{3}{4}$：$\\dfrac{1}{4}$ 不夠減 $\\dfrac{3}{4}$，借 $1 = \\dfrac{4}{4}$ $\\to 2\\dfrac{5}{4} - 1\\dfrac{3}{4} = 1\\dfrac{2}{4} = 1\\dfrac{1}{2}$。</li><li><strong>應用與化簡</strong>：算完先化成最簡分數，若是假分數可再化成帶分數。應用題要先讀懂「合起來」（加）還是「剩下／差」（減）。</li></ul>",
   "sections": [
     {
       "type": "true_false",
@@ -72,7 +72,7 @@
           "id": "g4b_ch1_2_q8",
           "number": 8,
           "type": "single_choice",
-          "content": "<p>$1\\dfrac{2}{5} + 2\\dfrac{4}{5} = ?$</p><p>A. $3\\dfrac{6}{5}$</p><p>B. $3\\dfrac{1}{5}$</p><p>C. $4\\dfrac{1}{5}$</p><p>D. $4\\dfrac{6}{5}$</p>",
+          "content": "<p>$1\\dfrac{2}{5} + 2\\dfrac{4}{5} = ?$（化成最簡帶分數）</p><p>A. $3\\dfrac{6}{5}$</p><p>B. $3\\dfrac{1}{5}$</p><p>C. $4\\dfrac{1}{5}$</p><p>D. $4\\dfrac{6}{5}$</p>",
           "answer": "C",
           "explanation": "<p>整數相加 $1 + 2 = 3$；分數相加 $\\dfrac{2}{5} + \\dfrac{4}{5} = \\dfrac{6}{5} = 1\\dfrac{1}{5}$。因為分數部分 $\\geq 1$ 要<strong>進位</strong>：$3 + 1\\dfrac{1}{5} = 4\\dfrac{1}{5}$。答案 C。</p>"
         },
@@ -96,7 +96,7 @@
           "id": "g4b_ch1_2_q11",
           "number": 11,
           "type": "single_choice",
-          "content": "<p>$2\\dfrac{3}{7} + \\dfrac{6}{7} = ?$</p><p>A. $2\\dfrac{9}{7}$</p><p>B. $3\\dfrac{2}{7}$</p><p>C. $2\\dfrac{2}{7}$</p><p>D. $3\\dfrac{9}{14}$</p>",
+          "content": "<p>$2\\dfrac{3}{7} + \\dfrac{6}{7} = ?$（化成最簡帶分數）</p><p>A. $2\\dfrac{9}{7}$</p><p>B. $3\\dfrac{2}{7}$</p><p>C. $2\\dfrac{2}{7}$</p><p>D. $3\\dfrac{9}{14}$</p>",
           "answer": "B",
           "explanation": "<p>整數仍是 $2$；分數相加 $\\dfrac{3}{7} + \\dfrac{6}{7} = \\dfrac{9}{7} = 1\\dfrac{2}{7}$（進位）。合起來 $2 + 1\\dfrac{2}{7} = 3\\dfrac{2}{7}$。答案 B。</p>"
         },

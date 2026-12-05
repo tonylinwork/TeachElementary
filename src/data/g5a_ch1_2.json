@@ -20,7 +20,7 @@
           "type": "true_false",
           "content": "<p>$36 \\div 6 \\div 2 = 36 \\div (6 \\div 2)$。</p>",
           "answer": "╳",
-          "explanation": "<p>錯誤。左式 $= 6 \\div 2 = 3$；右式 $= 36 \\div 3 = 12$。除法<strong>不滿足結合律</strong>，括號位置不同結果就不同，要由左到右算。</p>"
+          "explanation": "<p>錯誤。左式 $= 36 \\div 6 \\div 2 = 6 \\div 2 = 3$；右式 $= 36 \\div 3 = 12$。除法<strong>不滿足結合律</strong>，括號位置不同結果就不同，要由左到右算。</p>"
         },
         {
           "id": "g5a_ch1_2_q3",

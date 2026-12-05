@@ -44,7 +44,7 @@
           "type": "true_false",
           "content": "<p>周長相同的兩個長方形，面積一定也相同。</p>",
           "answer": "╳",
-          "explanation": "<p>錯誤。周長相同不代表面積相同。例：周長都是 $20$ 公分的長方形：長 $8$ 寬 $2$ → 面積 $16$ cm²；長 $5$ 寬 $5$ → 面積 $25$ cm²。<strong>同周長的長方形，越接近正方形面積越大</strong>。</p>"
+          "explanation": "<p>錯誤。周長相同不代表面積相同。例：周長都是 $20$ 公分的長方形：長 $8$ 寬 $2$ → 面積 $16$ 平方公分；長 $5$ 寬 $5$ → 面積 $25$ 平方公分。<strong>同周長的長方形，越接近正方形面積越大</strong>。</p>"
         }
       ]
     },
@@ -64,15 +64,15 @@
           "id": "g4b_ch3_1_q7",
           "number": 7,
           "type": "single_choice",
-          "content": "<p>一個長方形長 $9$ 公分、寬 $4$ 公分，它的面積是多少平方公分？</p><p>A. $13$ cm²</p><p>B. $26$ cm²</p><p>C. $36$ cm²</p><p>D. $18$ cm²</p>",
+          "content": "<p>一個長方形長 $9$ 公分、寬 $4$ 公分，它的面積是多少平方公分？</p><p>A. $13$ 平方公分</p><p>B. $26$ 平方公分</p><p>C. $36$ 平方公分</p><p>D. $18$ 平方公分</p>",
           "answer": "C",
-          "explanation": "<p>長方形面積 $= \\text{長} \\times \\text{寬} = 9 \\times 4 = \\mathbf{36}$ 平方公分。和上一題比較：相同圖形，周長 $26$ cm、面積 $36$ cm²，<strong>單位不同、意義不同</strong>。答案 C。</p>"
+          "explanation": "<p>長方形面積 $= \\text{長} \\times \\text{寬} = 9 \\times 4 = \\mathbf{36}$ 平方公分。和上一題比較：相同圖形，周長 $26$ 公分、面積 $36$ 平方公分，<strong>單位不同、意義不同</strong>。答案 C。</p>"
         },
         {
           "id": "g4b_ch3_1_q8",
           "number": 8,
           "type": "single_choice",
-          "content": "<p>一個正方形邊長 $7$ 公分，周長與面積分別是多少？</p><p>A. 周長 $14$ 公分，面積 $49$ cm²</p><p>B. 周長 $28$ 公分，面積 $49$ cm²</p><p>C. 周長 $49$ 公分，面積 $28$ cm²</p><p>D. 周長 $28$ 公分，面積 $14$ cm²</p>",
+          "content": "<p>一個正方形邊長 $7$ 公分，周長與面積分別是多少？</p><p>A. 周長 $14$ 公分，面積 $49$ 平方公分</p><p>B. 周長 $28$ 公分，面積 $49$ 平方公分</p><p>C. 周長 $49$ 公分，面積 $28$ 平方公分</p><p>D. 周長 $28$ 公分，面積 $14$ 平方公分</p>",
           "answer": "B",
           "explanation": "<p>正方形周長 $= \\text{邊長} \\times 4 = 7 \\times 4 = \\mathbf{28}$ 公分；正方形面積 $= \\text{邊長} \\times \\text{邊長} = 7 \\times 7 = \\mathbf{49}$ 平方公分。記住：周長乘 $4$，面積邊長相乘。答案 B。</p>"
         },
@@ -88,7 +88,7 @@
           "id": "g4b_ch3_1_q10",
           "number": 10,
           "type": "single_choice",
-          "content": "<p>$3$ 平方公尺等於多少平方公分？</p><p>A. $300$ cm²</p><p>B. $3000$ cm²</p><p>C. $30000$ cm²</p><p>D. $9000$ cm²</p>",
+          "content": "<p>$3$ 平方公尺等於多少平方公分？</p><p>A. $300$ 平方公分</p><p>B. $3000$ 平方公分</p><p>C. $30000$ 平方公分</p><p>D. $9000$ 平方公分</p>",
           "answer": "C",
           "explanation": "<p>$1\\text{ m}^2 = 10000\\text{ cm}^2$，所以 $3\\text{ m}^2 = 3 \\times 10000 = \\mathbf{30000}$ 平方公分。注意：面積換算用 $10000$ 倍，<strong>不是 $100$ 倍</strong>（$100$ 倍是長度的換算）。答案 C。</p>"
         },
@@ -104,23 +104,23 @@
           "id": "g4b_ch3_1_q12",
           "number": 12,
           "type": "single_choice",
-          "content": "<p>一間教室長 $8$ 公尺、寬 $6$ 公尺，要在地板鋪滿地磚，鋪地磚的面積是多少？</p><p>A. $14$ m²</p><p>B. $28$ m²</p><p>C. $48$ m²</p><p>D. $48$ m</p>",
+          "content": "<p>一間教室長 $8$ 公尺、寬 $6$ 公尺，要在地板鋪滿地磚，鋪地磚的面積是多少？</p><p>A. $14$ 平方公尺</p><p>B. $28$ 平方公尺</p><p>C. $48$ 平方公尺</p><p>D. $48$ 公尺</p>",
           "answer": "C",
-          "explanation": "<p>「鋪地磚」是鋪滿整個地板 → 求<strong>面積</strong>：$8 \\times 6 = \\mathbf{48}$ 平方公尺（m²）。注意單位是 m²（不是 m）；D 的單位錯了。答案 C。</p>"
+          "explanation": "<p>「鋪地磚」是鋪滿整個地板 → 求<strong>面積</strong>：$8 \\times 6 = \\mathbf{48}$ 平方公尺。注意單位是平方公尺（不是公尺）；D 的單位錯了。答案 C。</p>"
         },
         {
           "id": "g4b_ch3_1_q13",
           "number": 13,
           "type": "single_choice",
-          "content": "<p>下圖是一個 L 形圖形，由兩個長方形組成：大長方形長 $10$ 公分、寬 $6$ 公分；右下角缺一個長 $4$ 公分、寬 $3$ 公分的小長方形。L 形面積是多少平方公分？</p><div style=\"text-align:center;margin:10px 0;\"><svg width=\"260\" height=\"170\" viewBox=\"0 0 260 170\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"30,30 230,30 230,90 150,90 150,150 30,150\" fill=\"#cfe2ff\" stroke=\"#1f3d7a\" stroke-width=\"2\"/><text x=\"130\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" fill=\"#333\">10 公分</text><text x=\"245\" y=\"63\" font-size=\"13\" fill=\"#333\">3</text><text x=\"190\" y=\"85\" text-anchor=\"middle\" font-size=\"13\" fill=\"#666\">4</text><text x=\"158\" y=\"125\" font-size=\"13\" fill=\"#666\">3</text><text x=\"90\" y=\"165\" text-anchor=\"middle\" font-size=\"13\" fill=\"#333\">6</text><text x=\"18\" y=\"95\" font-size=\"13\" fill=\"#333\">6</text></svg></div><p>A. $60$ cm²　B. $48$ cm²　C. $72$ cm²　D. $42$ cm²</p>",
+          "content": "<p>下圖是一個 L 形圖形，由兩個長方形組成：大長方形長 $10$ 公分、寬 $6$ 公分；右下角缺一個長 $4$ 公分、寬 $3$ 公分的小長方形。L 形面積是多少平方公分？</p><div style=\"text-align:center;margin:8px 0;overflow-x:auto;\"><svg viewBox=\"0 0 260 170\" width=\"100%\" style=\"max-width:260px\" font-family=\"sans-serif\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"30,30 230,30 230,90 150,90 150,150 30,150\" fill=\"#cfe2ff\" stroke=\"#1f3d7a\" stroke-width=\"2\"/><text x=\"130\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" fill=\"#333\">10 公分</text><text x=\"245\" y=\"63\" font-size=\"13\" fill=\"#333\">3</text><text x=\"190\" y=\"85\" text-anchor=\"middle\" font-size=\"13\" fill=\"#666\">4</text><text x=\"158\" y=\"125\" font-size=\"13\" fill=\"#666\">3</text><text x=\"90\" y=\"165\" text-anchor=\"middle\" font-size=\"13\" fill=\"#333\">6</text><text x=\"18\" y=\"95\" font-size=\"13\" fill=\"#333\">6</text></svg></div><p>A. $60$ 平方公分</p><p>B. $48$ 平方公分</p><p>C. $72$ 平方公分</p><p>D. $42$ 平方公分</p>",
           "answer": "B",
-          "explanation": "<p>用「<strong>補形再扣</strong>」法：先補成完整大長方形 $10 \\times 6 = 60$ cm²，再扣掉缺角小長方形 $4 \\times 3 = 12$ cm²，得 L 形面積 $= 60 - 12 = \\mathbf{48}$ 平方公分。也可用切割法分成兩個長方形相加。答案 B。</p>"
+          "explanation": "<p>用「<strong>補形再扣</strong>」法：先補成完整大長方形 $10 \\times 6 = 60$ 平方公分，再扣掉缺角小長方形 $4 \\times 3 = 12$ 平方公分，得 L 形面積 $= 60 - 12 = \\mathbf{48}$ 平方公分。也可用切割法分成兩個長方形相加。答案 B。</p>"
         },
         {
           "id": "g4b_ch3_1_q14",
           "number": 14,
           "type": "single_choice",
-          "content": "<p>一個正方形的周長是 $36$ 公分，它的面積是多少平方公分？</p><p>A. $9$ cm²</p><p>B. $36$ cm²</p><p>C. $81$ cm²</p><p>D. $144$ cm²</p>",
+          "content": "<p>一個正方形的周長是 $36$ 公分，它的面積是多少平方公分？</p><p>A. $9$ 平方公分</p><p>B. $36$ 平方公分</p><p>C. $81$ 平方公分</p><p>D. $144$ 平方公分</p>",
           "answer": "C",
           "explanation": "<p>先求邊長：邊長 $=$ 周長 $\\div 4 = 36 \\div 4 = 9$ 公分。再求面積：$9 \\times 9 = \\mathbf{81}$ 平方公分。提醒：題目給周長要先反推邊長，再用面積公式。答案 C。</p>"
         },
@@ -130,7 +130,7 @@
           "type": "single_choice",
           "content": "<p>用 $24$ 公分的鐵絲圍成一個長方形（長寬都是整數），下列哪一組的<strong>面積最大</strong>？</p><p>A. 長 $11$、寬 $1$</p><p>B. 長 $9$、寬 $3$</p><p>C. 長 $8$、寬 $4$</p><p>D. 長 $6$、寬 $6$</p>",
           "answer": "D",
-          "explanation": "<p>先確認周長都是 $24$：A. $(11+1)\\times 2 = 24$ ✓；B. $(9+3)\\times 2 = 24$ ✓；C. $(8+4)\\times 2 = 24$ ✓；D. $(6+6)\\times 2 = 24$ ✓。面積：A. $11$；B. $27$；C. $32$；D. $\\mathbf{36}$ cm²。<strong>同周長越接近正方形面積越大</strong>，D 是正方形所以面積最大。答案 D。</p>"
+          "explanation": "<p>先確認周長都是 $24$：A. $(11+1)\\times 2 = 24$ ✓；B. $(9+3)\\times 2 = 24$ ✓；C. $(8+4)\\times 2 = 24$ ✓；D. $(6+6)\\times 2 = 24$ ✓。面積：A. $11$；B. $27$；C. $32$；D. $\\mathbf{36}$ 平方公分。<strong>同周長越接近正方形面積越大</strong>，D 是正方形所以面積最大。答案 D。</p>"
         }
       ]
     }
