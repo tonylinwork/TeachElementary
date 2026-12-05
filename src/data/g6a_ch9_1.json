@@ -104,7 +104,7 @@
           "id": "g6a_ch9_1_q7",
           "number": 7,
           "type": "single_choice",
-          "content": "<p>一個三角形的三邊長分別是 $6\\text{ cm}$、$8\\text{ cm}$、$10\\text{ cm}$，三個角分別是 $30^\\circ$、$60^\\circ$、$90^\\circ$。把它放大 $5$ 倍後，最大角是多少度？</p><p>A. $30^\\circ$</p><p>B. $60^\\circ$</p><p>C. $90^\\circ$</p><p>D. $450^\\circ$</p>",
+          "content": "<p>一個三角形的三個角分別是 $30^\\circ$、$60^\\circ$、$90^\\circ$，最短邊長 $6\\text{ cm}$。把它放大 $5$ 倍後，最大角是多少度？</p><p>A. $30^\\circ$</p><p>B. $60^\\circ$</p><p>C. $90^\\circ$</p><p>D. $450^\\circ$</p>",
           "answer": "C",
           "explanation": "<p>放大或縮小都<strong>不改變角度</strong>，只改變邊長。原三角形最大角 $= 90^\\circ$，放大 $5$ 倍後最大角還是 $\\mathbf{90^\\circ}$。D 是把 $90 \\times 5$（錯，倍率不乘到角度）。答案 C。</p>"
         },
