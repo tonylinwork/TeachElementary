@@ -58,7 +58,7 @@
           "type": "single_choice",
           "content": "<p>兩個相似三角形的邊長比是 $2 : 7$，較小三角形的面積是 $20\\text{ cm}^2$，較大三角形的面積是多少？</p><p>A. $70\\text{ cm}^2$</p><p>B. $140\\text{ cm}^2$</p><p>C. $245\\text{ cm}^2$</p><p>D. $490\\text{ cm}^2$</p>",
           "answer": "C",
-          "explanation": "<p>邊長比 $2 : 7$ $\\to$ <strong>面積比 $= 2^2 : 7^2 = 4 : 49$</strong>。<br/>設大三角形面積為 $S$，則 $\\dfrac{20}{S} = \\dfrac{4}{49} \\to S = \\dfrac{20 \\times 49}{4} = 5 \\times 49 = \\mathbf{245}\\text{ cm}^2$。<br/>檢驗：面積比 $20 : 245 = 4 : 49$ ✓。<br/><strong>陷阱</strong>：A 是直接用邊長比 $\\dfrac{7}{2} \\times 20 = 70$（誤把面積也按邊長比成長，少乘一次）；D 是把面積比再算一次（過頭）。答案 C。</p>"
+          "explanation": "<p>邊長比 $2 : 7$ $\\to$ <strong>面積比 $= 2^2 : 7^2 = 4 : 49$</strong>。<br/>設大三角形面積為 $S$，則 $\\dfrac{20}{S} = \\dfrac{4}{49} \\to S = \\dfrac{20 \\times 49}{4} = 5 \\times 49 = \\mathbf{245}\\text{ cm}^2$。<br/>檢驗：面積比 $20 : 245 = 4 : 49$ ✓。<br/><strong>陷阱</strong>：A 是直接用邊長比 $\\dfrac{7}{2} \\times 20 = 70$（誤把面積也按邊長比成長，少乘一次）；D 是 $20 \\times 49 \\div 2 = 490$（分母錯用邊長比的 $2$，而不是面積比的 $4$）。答案 C。</p>"
         },
         {
           "id": "g6c_ch7_1_q7",
@@ -66,7 +66,7 @@
           "type": "single_choice",
           "content": "<p>兩個相似的長方體玩具，邊長比是 $1 : 5$。已知小玩具的體積是 $8\\text{ cm}^3$，大玩具的體積是多少？</p><p>A. $40\\text{ cm}^3$</p><p>B. $200\\text{ cm}^3$</p><p>C. $1000\\text{ cm}^3$</p><p>D. $5000\\text{ cm}^3$</p>",
           "answer": "C",
-          "explanation": "<p>邊長比 $1 : 5$ $\\to$ <strong>體積比 $= 1^3 : 5^3 = 1 : 125$</strong>。<br/>大玩具體積 $= 8 \\times 125 = \\mathbf{1000}\\text{ cm}^3$。<br/>檢驗：$8 : 1000 = 1 : 125$ ✓。<br/><strong>陷阱</strong>：A 是把體積按邊長比直接放 $5$ 倍（少乘兩次）；B 是按面積比 $1 : 25$ 算（少乘一次）；D 是錯把比例尺當倍率亂套。<br/><strong>策略口訣</strong>：「體積比是邊長比的立方」，邊長 $\\times 5$ → 體積 $\\times 5 \\times 5 \\times 5 = 125$。答案 C。</p>"
+          "explanation": "<p>邊長比 $1 : 5$ $\\to$ <strong>體積比 $= 1^3 : 5^3 = 1 : 125$</strong>。<br/>大玩具體積 $= 8 \\times 125 = \\mathbf{1000}\\text{ cm}^3$。<br/>檢驗：$8 : 1000 = 1 : 125$ ✓。<br/><strong>陷阱</strong>：A 是把體積按邊長比直接放 $5$ 倍（少乘兩次）；B 是按面積比 $1 : 25$ 算（少乘一次）；D 是多乘了一次 $5$（$8 \\times 5 \\times 5 \\times 5 \\times 5 = 5000$）。<br/><strong>策略口訣</strong>：「體積比是邊長比的立方」，邊長 $\\times 5$ → 體積 $\\times 5 \\times 5 \\times 5 = 125$。答案 C。</p>"
         },
         {
           "id": "g6c_ch7_1_q8",
@@ -106,7 +106,7 @@
           "type": "single_choice",
           "content": "<p>兩個相似三角形的面積比是 $9 : 49$。較小三角形的周長是 $24\\text{ cm}$，較大三角形的周長是多少？</p><p>A. $56\\text{ cm}$</p><p>B. $84\\text{ cm}$</p><p>C. $112\\text{ cm}$</p><p>D. $168\\text{ cm}$</p>",
           "answer": "A",
-          "explanation": "<p><strong>反向操作</strong>：面積比 $9 : 49$ 開平方 $\\to$ 邊長比 $= \\sqrt{9} : \\sqrt{49} = 3 : 7$。<br/>周長也是「一維長度」，所以周長比 $=$ 邊長比 $= 3 : 7$。<br/>設大三角形周長為 $L$：$\\dfrac{24}{L} = \\dfrac{3}{7} \\to L = \\dfrac{24 \\times 7}{3} = 8 \\times 7 = \\mathbf{56}\\text{ cm}$。<br/>檢驗：$24 : 56 = 3 : 7$ ✓，平方後 $9 : 49$ ✓。<br/><strong>關鍵策略</strong>：題目給面積比但問周長，必須先開平方換回邊長比；不可直接用面積比 $9 : 49$ 來算周長（那會錯）。答案 A。</p>"
+          "explanation": "<p><strong>反向操作</strong>：面積比 $9 : 49$ 反推邊長比：因為 $3 \\times 3 = 9$、$7 \\times 7 = 49$ $\\to$ 邊長比 $= 3 : 7$。<br/>周長也是「一維長度」，所以周長比 $=$ 邊長比 $= 3 : 7$。<br/>設大三角形周長為 $L$：$\\dfrac{24}{L} = \\dfrac{3}{7} \\to L = \\dfrac{24 \\times 7}{3} = 8 \\times 7 = \\mathbf{56}\\text{ cm}$。<br/>檢驗：$24 : 56 = 3 : 7$ ✓，平方後 $9 : 49$ ✓。<br/><strong>關鍵策略</strong>：題目給面積比但問周長，必須先開平方換回邊長比；不可直接用面積比 $9 : 49$ 來算周長（那會錯）。答案 A。</p>"
         },
         {
           "id": "g6c_ch7_1_q13",
