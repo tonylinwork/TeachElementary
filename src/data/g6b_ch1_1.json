@@ -192,25 +192,25 @@
           "id": "g6b_ch1_1_q23",
           "number": 23,
           "type": "single_choice",
-          "content": "<p>計算 $3.5-1\\dfrac{1}{4}$ 的結果是？</p><p>A. $1.25$</p><p>B. $2.25$</p><p>C. $2.5$</p><p>D. $4.75$</p>",
-          "answer": "B",
-          "explanation": "<p>$1\\dfrac{1}{4}=1.25$，所以 $3.5-1.25=2.25$。答案 B。</p>"
+          "content": "<p>計算 $3.5-1\\dfrac{1}{4}$ 的結果是？</p><p>A. $1.25$</p><p>B. $4.75$</p><p>C. $2.5$</p><p>D. $2.25$</p>",
+          "answer": "D",
+          "explanation": "<p>$1\\dfrac{1}{4}=1.25$，所以 $3.5-1.25=2.25$。答案 D。</p>"
         },
         {
           "id": "g6b_ch1_1_q24",
           "number": 24,
           "type": "single_choice",
-          "content": "<p>計算 $\\dfrac{4}{7} \\times \\dfrac{21}{8}$ 的結果是？</p><p>A. $\\dfrac{3}{2}$</p><p>B. $\\dfrac{1}{6}$</p><p>C. $\\dfrac{2}{3}$</p><p>D. $\\dfrac{7}{4}$</p>",
-          "answer": "A",
-          "explanation": "<p>先約分：$4$ 和 $8$ 約成 $1$ 和 $2$，$21$ 和 $7$ 約成 $3$ 和 $1$，得 $\\dfrac{3}{2}$。答案 A。</p>"
+          "content": "<p>計算 $\\dfrac{4}{7} \\times \\dfrac{21}{8}$ 的結果是？</p><p>A. $\\dfrac{7}{4}$</p><p>B. $\\dfrac{1}{6}$</p><p>C. $\\dfrac{2}{3}$</p><p>D. $\\dfrac{3}{2}$</p>",
+          "answer": "D",
+          "explanation": "<p>先約分：$4$ 和 $8$ 約成 $1$ 和 $2$，$21$ 和 $7$ 約成 $3$ 和 $1$，得 $\\dfrac{3}{2}$。答案 D。</p>"
         },
         {
           "id": "g6b_ch1_1_q25",
           "number": 25,
           "type": "single_choice",
-          "content": "<p>計算 $18-(2+3)\\times 2$ 的結果是？</p><p>A. $8$</p><p>B. $13$</p><p>C. $26$</p><p>D. $30$</p>",
-          "answer": "A",
-          "explanation": "<p>先算括號 $2+3=5$，再算乘法 $5\\times2=10$，最後 $18-10=8$。答案 A。</p>"
+          "content": "<p>計算 $18-(2+3)\\times 2$ 的結果是？</p><p>A. $30$</p><p>B. $13$</p><p>C. $26$</p><p>D. $8$</p>",
+          "answer": "D",
+          "explanation": "<p>先算括號 $2+3=5$，再算乘法 $5\\times2=10$，最後 $18-10=8$。答案 D。</p>"
         },
         {
           "id": "g6b_ch1_1_q26",
@@ -232,17 +232,17 @@
           "id": "g6b_ch1_1_q28",
           "number": 28,
           "type": "single_choice",
-          "content": "<p>計算 $\\dfrac{7}{9} \\div \\dfrac{14}{15}$ 的結果是？</p><p>A. $\\dfrac{5}{6}$</p><p>B. $\\dfrac{6}{5}$</p><p>C. $\\dfrac{98}{135}$</p><p>D. $\\dfrac{21}{14}$</p>",
-          "answer": "A",
-          "explanation": "<p>除以分數要乘倒數：$\\dfrac{7}{9}\\times\\dfrac{15}{14}$。約分後得 $\\dfrac{5}{6}$。答案 A。</p>"
+          "content": "<p>計算 $\\dfrac{7}{9} \\div \\dfrac{14}{15}$ 的結果是？</p><p>A. $\\dfrac{21}{14}$</p><p>B. $\\dfrac{6}{5}$</p><p>C. $\\dfrac{98}{135}$</p><p>D. $\\dfrac{5}{6}$</p>",
+          "answer": "D",
+          "explanation": "<p>除以分數要乘倒數：$\\dfrac{7}{9}\\times\\dfrac{15}{14}$。約分後得 $\\dfrac{5}{6}$。答案 D。</p>"
         },
         {
           "id": "g6b_ch1_1_q29",
           "number": 29,
           "type": "single_choice",
-          "content": "<p>利用分配律，$2.5\\times 9.8+2.5\\times0.2$ 可改寫成？</p><p>A. $2.5\\times(9.8+0.2)$</p><p>B. $2.5\\times(9.8-0.2)$</p><p>C. $(2.5+9.8)\\times0.2$</p><p>D. $9.8\\times(2.5+0.2)$</p>",
-          "answer": "A",
-          "explanation": "<p>兩項都有共同因數 $2.5$，可提出：$2.5\\times(9.8+0.2)$。答案 A。</p>"
+          "content": "<p>利用分配律，$2.5\\times 9.8+2.5\\times0.2$ 可改寫成？</p><p>A. $9.8\\times(2.5+0.2)$</p><p>B. $2.5\\times(9.8-0.2)$</p><p>C. $(2.5+9.8)\\times0.2$</p><p>D. $2.5\\times(9.8+0.2)$</p>",
+          "answer": "D",
+          "explanation": "<p>兩項都有共同因數 $2.5$，可提出：$2.5\\times(9.8+0.2)$。答案 D。</p>"
         },
         {
           "id": "g6b_ch1_1_q30",
