@@ -64,9 +64,9 @@
           "id": "g5b_ch2_2_q7",
           "number": 7,
           "type": "single_choice",
-          "content": "<p>$1 \\div \\dfrac{1}{5} = ?$</p><p>A. $\\dfrac{1}{5}$</p><p>B. $5$</p><p>C. $\\dfrac{5}{1}$（與 $5$ 相同）</p><p>D. $\\dfrac{1}{6}$</p>",
+          "content": "<p>$1 \\div \\dfrac{1}{5} = ?$</p><p>A. $\\dfrac{1}{5}$</p><p>B. $5$</p><p>C. $\\dfrac{6}{5}$</p><p>D. $\\dfrac{1}{6}$</p>",
           "answer": "B",
-          "explanation": "<p>$1 \\div \\dfrac{1}{5} = 1 \\times \\dfrac{5}{1} = 5$。意義是「$1$ 裡有 $5$ 個 $\\dfrac{1}{5}$」。選項 C 雖然數值也等於 $5$，但題目要的是<strong>標準答案形式</strong>。答案 B。</p>"
+          "explanation": "<p>$1 \\div \\dfrac{1}{5} = 1 \\times \\dfrac{5}{1} = 5$。意義是「$1$ 裡有 $5$ 個 $\\dfrac{1}{5}$」。答案 B。</p>"
         },
         {
           "id": "g5b_ch2_2_q8",
