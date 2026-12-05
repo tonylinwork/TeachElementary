@@ -72,7 +72,7 @@
           "id": "g5a_ch3_2_q8",
           "number": 8,
           "type": "single_choice",
-          "content": "<p>$\\dfrac{5}{6} \\times \\dfrac{3}{10} = ?$</p><p>A. $\\dfrac{15}{60}$</p><p>B. $\\dfrac{1}{4}$</p><p>C. $\\dfrac{1}{2}$</p><p>D. $\\dfrac{8}{16}$</p>",
+          "content": "<p>$\\dfrac{5}{6} \\times \\dfrac{3}{10} = ?$（化成最簡分數）</p><p>A. $\\dfrac{15}{60}$</p><p>B. $\\dfrac{1}{4}$</p><p>C. $\\dfrac{1}{2}$</p><p>D. $\\dfrac{8}{16}$</p>",
           "answer": "B",
           "explanation": "<p>先約分再乘：$5$ 與 $10$ 同除 $5$（$5 \\to 1$、$10 \\to 2$）；$3$ 與 $6$ 同除 $3$（$3 \\to 1$、$6 \\to 2$）。剩 $\\dfrac{1}{2} \\times \\dfrac{1}{2} = \\dfrac{1}{4}$。答案 B。</p>"
         },
@@ -80,7 +80,7 @@
           "id": "g5a_ch3_2_q9",
           "number": 9,
           "type": "single_choice",
-          "content": "<p>長 $\\dfrac{3}{4}$ 公尺、寬 $\\dfrac{2}{5}$ 公尺的長方形，面積是多少平方公尺？</p><p>A. $\\dfrac{6}{20}$ 平方公尺</p><p>B. $\\dfrac{3}{10}$ 平方公尺</p><p>C. $\\dfrac{5}{9}$ 平方公尺</p><p>D. $\\dfrac{23}{20}$ 平方公尺</p>",
+          "content": "<p>長 $\\dfrac{3}{4}$ 公尺、寬 $\\dfrac{2}{5}$ 公尺的長方形，面積是多少平方公尺？（化成最簡分數）</p><p>A. $\\dfrac{6}{20}$ 平方公尺</p><p>B. $\\dfrac{3}{10}$ 平方公尺</p><p>C. $\\dfrac{5}{9}$ 平方公尺</p><p>D. $\\dfrac{23}{20}$ 平方公尺</p>",
           "answer": "B",
           "explanation": "<p>長方形面積 $=$ 長 $\\times$ 寬 $= \\dfrac{3}{4} \\times \\dfrac{2}{5} = \\dfrac{3 \\times 2}{4 \\times 5} = \\dfrac{6}{20} = \\dfrac{3}{10}$ 平方公尺。最簡分數要寫 $\\dfrac{3}{10}$。答案 B。</p>"
         },
@@ -96,7 +96,7 @@
           "id": "g5a_ch3_2_q11",
           "number": 11,
           "type": "single_choice",
-          "content": "<p>$\\dfrac{5}{7}$ 的倒數是？</p><p>A. $\\dfrac{5}{7}$</p><p>B. $\\dfrac{7}{5}$</p><p>C. $-\\dfrac{5}{7}$</p><p>D. $1\\dfrac{5}{7}$</p>",
+          "content": "<p>$\\dfrac{5}{7}$ 的倒數是？</p><p>A. $\\dfrac{5}{7}$</p><p>B. $\\dfrac{7}{5}$</p><p>C. $\\dfrac{2}{7}$</p><p>D. $1\\dfrac{5}{7}$</p>",
           "answer": "B",
           "explanation": "<p>倒數 $=$ 分子分母對調，所以 $\\dfrac{5}{7}$ 的倒數是 $\\dfrac{7}{5}$。驗證：$\\dfrac{5}{7} \\times \\dfrac{7}{5} = \\dfrac{35}{35} = 1$ ✓。答案 B。</p>"
         },
@@ -104,7 +104,7 @@
           "id": "g5a_ch3_2_q12",
           "number": 12,
           "type": "single_choice",
-          "content": "<p>整數 $6$ 的倒數是？</p><p>A. $-6$</p><p>B. $\\dfrac{1}{6}$</p><p>C. $\\dfrac{6}{1}$</p><p>D. $6$</p>",
+          "content": "<p>整數 $6$ 的倒數是？</p><p>A. $1$</p><p>B. $\\dfrac{1}{6}$</p><p>C. $\\dfrac{6}{1}$</p><p>D. $6$</p>",
           "answer": "B",
           "explanation": "<p>把 $6$ 看成 $\\dfrac{6}{1}$，分子分母對調得 $\\dfrac{1}{6}$。驗證：$6 \\times \\dfrac{1}{6} = 1$ ✓。<strong>整數 $n$ 的倒數是 $\\dfrac{1}{n}$</strong>（$n \\ne 0$）。答案 B。</p>"
         },
@@ -128,7 +128,7 @@
           "id": "g5a_ch3_2_q15",
           "number": 15,
           "type": "single_choice",
-          "content": "<p>每小時走 $\\dfrac{4}{5}$ 公里，走 $\\dfrac{3}{4}$ 小時，共走多少公里？</p><p>A. $\\dfrac{7}{9}$ 公里</p><p>B. $\\dfrac{12}{20}$ 公里</p><p>C. $\\dfrac{3}{5}$ 公里</p><p>D. $\\dfrac{1}{20}$ 公里</p>",
+          "content": "<p>每小時走 $\\dfrac{4}{5}$ 公里，走 $\\dfrac{3}{4}$ 小時，共走多少公里？（化成最簡分數）</p><p>A. $\\dfrac{7}{9}$ 公里</p><p>B. $\\dfrac{12}{20}$ 公里</p><p>C. $\\dfrac{3}{5}$ 公里</p><p>D. $\\dfrac{1}{20}$ 公里</p>",
           "answer": "C",
           "explanation": "<p>路程 $=$ 速率 $\\times$ 時間 $= \\dfrac{4}{5} \\times \\dfrac{3}{4}$。先約分：$4$ 與 $4$ 約掉，剩 $\\dfrac{1}{5} \\times \\dfrac{3}{1} = \\dfrac{3}{5}$ 公里。$\\dfrac{12}{20}$ 雖等於 $\\dfrac{3}{5}$ 但不是最簡。答案 C。</p>"
         }
