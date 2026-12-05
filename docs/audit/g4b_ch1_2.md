@@ -1,5 +1,5 @@
 # g4b_ch1_2 校對紀錄
-校對：worker el-a ｜ 2026-12-05 ｜ audit_check：ERROR 0、WARN 1
+校對：worker el-a ｜ 2026-12-05 ｜ audit_check：ERROR 0、WARN 0
 獨立重算：15/15 題 ✅
 
 | 題 id | 問題類型 | 改了什麼 | 為什麼 |
