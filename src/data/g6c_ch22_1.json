@@ -96,9 +96,9 @@
           "id": "g6c_ch22_1_q6",
           "number": 6,
           "type": "single_choice",
-          "content": "<p>下列哪一個圖形有 $4$ 條對稱軸？</p><p>A. 長方形（非正方形）</p><p>B. 正方形</p><p>C. 等腰三角形</p><p>D. 平行四邊形</p>",
-          "answer": "B",
-          "explanation": "<p>各圖形對稱軸數量：A. 長方形 $2$ 條（兩條中線）；<strong>B. 正方形 $4$ 條（兩條中線 $+$ 兩條對角線）</strong>；C. 等腰三角形 $1$ 條；D. 一般平行四邊形 $0$ 條。答案 B。</p>"
+          "content": "<p>下列哪一個圖形有 $4$ 條對稱軸？</p><p>A. 長方形（非正方形）</p><p>B. 平行四邊形</p><p>C. 等腰三角形</p><p>D. 正方形</p>",
+          "answer": "D",
+          "explanation": "<p>各圖形對稱軸數量：A. 長方形 $2$ 條（兩條中線）；B. 一般平行四邊形 $0$ 條；C. 等腰三角形 $1$ 條；<strong>D. 正方形 $4$ 條（兩條中線 $+$ 兩條對角線）</strong>。答案 D。</p>"
         },
         {
           "id": "g6c_ch22_1_q7",
@@ -144,9 +144,9 @@
           "id": "g6c_ch22_1_q12",
           "number": 12,
           "type": "single_choice",
-          "content": "<p>下列哪一個圖形<strong>恰好</strong>只有 $1$ 條對稱軸？</p><p>A. 正方形</p><p>B. 一般等腰三角形（非正三角形）</p><p>C. 長方形（非正方形）</p><p>D. 圓</p>",
-          "answer": "B",
-          "explanation": "<p>A 正方形 $4$ 條；<strong>B. 等腰三角形 $1$ 條（頂角的角平分線）</strong>；C 長方形 $2$ 條；D 圓無限多條。答案 B。</p>"
+          "content": "<p>下列哪一個圖形<strong>恰好</strong>只有 $1$ 條對稱軸？</p><p>A. 正方形</p><p>B. 圓</p><p>C. 長方形（非正方形）</p><p>D. 一般等腰三角形（非正三角形）</p>",
+          "answer": "D",
+          "explanation": "<p>A 正方形 $4$ 條；B 圓無限多條；C 長方形 $2$ 條；<strong>D. 等腰三角形 $1$ 條（頂角的角平分線）</strong>。答案 D。</p>"
         },
         {
           "id": "g6c_ch22_1_q13",
@@ -168,9 +168,9 @@
           "id": "g6c_ch22_1_q15",
           "number": 15,
           "type": "single_choice",
-          "content": "<p>$\\triangle ABC$ 中，$\\overline{AB} = \\overline{AC} = 5\\text{ cm}$、$\\overline{BC} = 6\\text{ cm}$；$\\triangle DEF$ 中，$\\overline{DE} = \\overline{DF} = 5\\text{ cm}$、$\\overline{EF} = 6\\text{ cm}$。兩三角形的關係是？</p><p>A. 相似但不全等</p><p>B. 全等（由 SSS 判定）</p><p>C. 全等（由 ASA 判定）</p><p>D. 形狀完全不同</p>",
-          "answer": "B",
-          "explanation": "<p>三組對應邊都相等：$\\overline{AB} = \\overline{DE} = 5$、$\\overline{AC} = \\overline{DF} = 5$、$\\overline{BC} = \\overline{EF} = 6$，符合 <strong>SSS（邊邊邊）</strong>條件，所以 $\\triangle ABC \\cong \\triangle DEF$。答案 B。</p>"
+          "content": "<p>$\\triangle ABC$ 中，$\\overline{AB} = \\overline{AC} = 5\\text{ cm}$、$\\overline{BC} = 6\\text{ cm}$；$\\triangle DEF$ 中，$\\overline{DE} = \\overline{DF} = 5\\text{ cm}$、$\\overline{EF} = 6\\text{ cm}$。兩三角形的關係是？</p><p>A. 相似但不全等</p><p>B. 形狀完全不同</p><p>C. 全等（由 ASA 判定）</p><p>D. 全等（由 SSS 判定）</p>",
+          "answer": "D",
+          "explanation": "<p>三組對應邊都相等：$\\overline{AB} = \\overline{DE} = 5$、$\\overline{AC} = \\overline{DF} = 5$、$\\overline{BC} = \\overline{EF} = 6$，符合 <strong>SSS（邊邊邊）</strong>條件，所以 $\\triangle ABC \\cong \\triangle DEF$。答案 D。</p>"
         },
         {
           "id": "g6c_ch22_1_q21",
@@ -216,9 +216,9 @@
           "id": "g6c_ch22_1_q26",
           "number": 26,
           "type": "single_choice",
-          "content": "<p>一個等腰三角形（非正三角形）的對稱軸會通過哪裡？</p><p>A. 兩個底角</p><p>B. 頂角與底邊中點</p><p>C. 任意兩邊中點</p><p>D. 三個頂點</p>",
-          "answer": "B",
-          "explanation": "<p>等腰三角形的唯一對稱軸會通過頂角，並垂直平分底邊，也就是通過頂角和底邊中點。答案 B。</p>"
+          "content": "<p>一個等腰三角形（非正三角形）的對稱軸會通過哪裡？</p><p>A. 兩個底角</p><p>B. 三個頂點</p><p>C. 任意兩邊中點</p><p>D. 頂角與底邊中點</p>",
+          "answer": "D",
+          "explanation": "<p>等腰三角形的唯一對稱軸會通過頂角，並垂直平分底邊，也就是通過頂角和底邊中點。答案 D。</p>"
         },
         {
           "id": "g6c_ch22_1_q27",
@@ -240,9 +240,9 @@
           "id": "g6c_ch22_1_q29",
           "number": 29,
           "type": "single_choice",
-          "content": "<p>兩個三角形符合 SAS 全等條件時，SAS 中的 A 必須是什麼角？</p><p>A. 任意一個角</p><p>B. 兩邊的夾角</p><p>C. 最大的角</p><p>D. 最小的角</p>",
-          "answer": "B",
-          "explanation": "<p>SAS 是「兩邊及其夾角」對應相等，其中角必須是那兩條邊夾住的角，才足以判定全等。答案 B。</p>"
+          "content": "<p>兩個三角形符合 SAS 全等條件時，SAS 中的 A 必須是什麼角？</p><p>A. 兩邊的夾角</p><p>B. 任意一個角</p><p>C. 最大的角</p><p>D. 最小的角</p>",
+          "answer": "A",
+          "explanation": "<p>SAS 是「兩邊及其夾角」對應相等，其中角必須是那兩條邊夾住的角，才足以判定全等。答案 A。</p>"
         },
         {
           "id": "g6c_ch22_1_q30",
