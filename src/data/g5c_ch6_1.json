@@ -44,7 +44,7 @@
           "type": "true_false",
           "content": "<p>數列 $2, 6, 18, 54, \\ldots$ 是公差為 $4$ 的等差數列。</p>",
           "answer": "╳",
-          "explanation": "<p>錯誤。檢查相鄰兩項的差：$6 - 2 = 4$、$18 - 6 = 12$、$54 - 18 = 36$，<strong>差不固定</strong>，所以不是等差數列。<br/>再檢查相鄰兩項的比：$6 \\div 2 = 3$、$18 \\div 6 = 3$、$54 \\div 18 = 3$，<strong>比固定為 $3$</strong>。所以這是公<strong>比</strong>為 $3$ 的等<strong>比</strong>數列，不是等差。</p>"
+          "explanation": "<p>錯誤。檢查相鄰兩項的差：$6 - 2 = 4$、$18 - 6 = 12$、$54 - 18 = 36$，<strong>差不固定</strong>，所以不是等差數列。<br/>改看相鄰兩項的比：$6 \\div 2 = 3$、$18 \\div 6 = 3$、$54 \\div 18 = 3$，<strong>比固定為 $3$</strong>。所以這是公<strong>比</strong>為 $3$ 的等<strong>比</strong>數列，不是等差。</p>"
         }
       ]
     },
@@ -120,7 +120,7 @@
           "id": "g5c_ch6_1_q14",
           "number": 14,
           "type": "single_choice",
-          "content": "<p>等差數列 $3, 7, 11, 15, \\ldots, 99$ 的所有項數加起來的總和是多少？</p><p>A. $1224$</p><p>B. $1275$</p><p>C. $1326$</p><p>D. $1428$</p>",
+          "content": "<p>等差數列 $3, 7, 11, 15, \\ldots, 99$ 的所有項加起來的總和是多少？</p><p>A. $1224$</p><p>B. $1275$</p><p>C. $1326$</p><p>D. $1428$</p>",
           "answer": "B",
           "explanation": "<p><strong>先求項數</strong>：首項 $3$、末項 $99$、公差 $4$。<br/>$n = \\dfrac{99 - 3}{4} + 1 = \\dfrac{96}{4} + 1 = 24 + 1 = 25$ 項。<br/><strong>再求和</strong>：$S = \\dfrac{(3 + 99) \\times 25}{2} = \\dfrac{102 \\times 25}{2} = \\dfrac{2550}{2} = \\mathbf{1275}$。<br/><strong>常見錯誤</strong>：項數算成 $24$（漏 $+1$）會得 $1224$（A）。答案 B。</p>"
         },
