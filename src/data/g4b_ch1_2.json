@@ -72,7 +72,7 @@
           "id": "g4b_ch1_2_q8",
           "number": 8,
           "type": "single_choice",
-          "content": "<p>$1\\dfrac{2}{5} + 2\\dfrac{4}{5} = ?$</p><p>A. $3\\dfrac{6}{5}$</p><p>B. $3\\dfrac{1}{5}$</p><p>C. $4\\dfrac{1}{5}$</p><p>D. $4\\dfrac{6}{5}$</p>",
+          "content": "<p>$1\\dfrac{2}{5} + 2\\dfrac{4}{5} = ?$（化成最簡帶分數）</p><p>A. $3\\dfrac{6}{5}$</p><p>B. $3\\dfrac{1}{5}$</p><p>C. $4\\dfrac{1}{5}$</p><p>D. $4\\dfrac{6}{5}$</p>",
           "answer": "C",
           "explanation": "<p>整數相加 $1 + 2 = 3$；分數相加 $\\dfrac{2}{5} + \\dfrac{4}{5} = \\dfrac{6}{5} = 1\\dfrac{1}{5}$。因為分數部分 $\\geq 1$ 要<strong>進位</strong>：$3 + 1\\dfrac{1}{5} = 4\\dfrac{1}{5}$。答案 C。</p>"
         },
@@ -96,7 +96,7 @@
           "id": "g4b_ch1_2_q11",
           "number": 11,
           "type": "single_choice",
-          "content": "<p>$2\\dfrac{3}{7} + \\dfrac{6}{7} = ?$</p><p>A. $2\\dfrac{9}{7}$</p><p>B. $3\\dfrac{2}{7}$</p><p>C. $2\\dfrac{2}{7}$</p><p>D. $3\\dfrac{9}{14}$</p>",
+          "content": "<p>$2\\dfrac{3}{7} + \\dfrac{6}{7} = ?$（化成最簡帶分數）</p><p>A. $2\\dfrac{9}{7}$</p><p>B. $3\\dfrac{2}{7}$</p><p>C. $2\\dfrac{2}{7}$</p><p>D. $3\\dfrac{9}{14}$</p>",
           "answer": "B",
           "explanation": "<p>整數仍是 $2$；分數相加 $\\dfrac{3}{7} + \\dfrac{6}{7} = \\dfrac{9}{7} = 1\\dfrac{2}{7}$（進位）。合起來 $2 + 1\\dfrac{2}{7} = 3\\dfrac{2}{7}$。答案 B。</p>"
         },
