@@ -338,7 +338,7 @@
           "type": "single_choice",
           "content": "<p>一個長方體，長 $8\\text{ cm}$、寬 $5\\text{ cm}$、高 $6\\text{ cm}$，體積是多少？</p><p>A. $19\\text{ cm}^3$</p><p>B. $120\\text{ cm}^3$</p><p>C. $240\\text{ cm}^3$</p><p>D. $480\\text{ cm}^3$</p>",
           "answer": "C",
-          "explanation": "<p>長方體體積 $=$ 長 $\\times$ 寬 $\\times$ 高 $= 8 \\times 5 \\times 6 = \\mathbf{240}\\text{ cm}^3$。A 是把三邊相加（錯）；B 漏乘高；D 是體積的 $2$ 倍。答案 C。</p>"
+          "explanation": "<p>長方體體積 $=$ 長 $\\times$ 寬 $\\times$ 高 $= 8 \\times 5 \\times 6 = \\mathbf{240}\\text{ cm}^3$。A 是把三邊相加（錯）；B 只有體積的一半；D 是體積的 $2$ 倍。答案 C。</p>"
         },
         {
           "id": "g6b_ch3_1_q42",
@@ -360,9 +360,9 @@
           "id": "g6b_ch3_1_q44",
           "number": 44,
           "type": "single_choice",
-          "content": "<p>一個圓柱，底面半徑 $5\\text{ cm}$、高 $10\\text{ cm}$，體積約是多少？（$\\pi \\approx 3.14$）</p><p>A. $約\\ 157\\text{ cm}^3$</p><p>B. $約\\ 314\\text{ cm}^3$</p><p>C. $約\\ 785\\text{ cm}^3$</p><p>D. $約\\ 1570\\text{ cm}^3$</p>",
+          "content": "<p>一個圓柱，底面半徑 $5\\text{ cm}$、高 $10\\text{ cm}$，體積約是多少？（$\\pi \\approx 3.14$）</p><p>A. 約 $157\\text{ cm}^3$</p><p>B. 約 $314\\text{ cm}^3$</p><p>C. 約 $785\\text{ cm}^3$</p><p>D. 約 $1570\\text{ cm}^3$</p>",
           "answer": "C",
-          "explanation": "<p>圓柱體積 $=$ 半徑 $\\times$ 半徑 $\\times \\pi \\times$ 高 $= 5 \\times 5 \\times 3.14 \\times 10 = 25 \\times 3.14 \\times 10 = \\mathbf{785}\\text{ cm}^3$。用到 $3.14$ 所以要加「約」。A 是底面周長 $\\times$ 高（錯把周長當底面積）。答案 C。</p>"
+          "explanation": "<p>圓柱體積 $=$ 半徑 $\\times$ 半徑 $\\times \\pi \\times$ 高 $= 5 \\times 5 \\times 3.14 \\times 10 = 25 \\times 3.14 \\times 10 = \\mathbf{785}\\text{ cm}^3$。用到 $3.14$ 所以要加「約」。B 是底面周長 $\\times$ 高（錯把周長當底面積）。答案 C。</p>"
         },
         {
           "id": "g6b_ch3_1_q45",
@@ -376,7 +376,7 @@
           "id": "g6b_ch3_1_q46",
           "number": 46,
           "type": "single_choice",
-          "content": "<p>一個圓柱底面半徑 $4\\text{ cm}$、高 $9\\text{ cm}$，表面積約是多少？（$\\pi \\approx 3.14$）</p><p>A. $約\\ 226.08\\text{ cm}^2$</p><p>B. $約\\ 326.56\\text{ cm}^2$</p><p>C. $約\\ 100.48\\text{ cm}^2$</p><p>D. $約\\ 452.16\\text{ cm}^2$</p>",
+          "content": "<p>一個圓柱底面半徑 $4\\text{ cm}$、高 $9\\text{ cm}$，表面積約是多少？（$\\pi \\approx 3.14$）</p><p>A. 約 $226.08\\text{ cm}^2$</p><p>B. 約 $326.56\\text{ cm}^2$</p><p>C. 約 $100.48\\text{ cm}^2$</p><p>D. 約 $452.16\\text{ cm}^2$</p>",
           "answer": "B",
           "explanation": "<p>兩個底面積 $= 2 \\times 4 \\times 4 \\times 3.14 = 32 \\times 3.14 = 100.48$；側面積 $=$ 底面周長 $\\times$ 高 $= 2 \\times 4 \\times 3.14 \\times 9 = 72 \\times 3.14 = 226.08$。<strong>總和 $= 100.48 + 226.08 = 326.56\\text{ cm}^2$</strong>。技巧：先把 $32 + 72 = 104$ 再乘 $3.14$，$104 \\times 3.14 = 326.56$。答案 B。</p>"
         },
@@ -408,9 +408,9 @@
           "id": "g6b_ch3_1_q50",
           "number": 50,
           "type": "single_choice",
-          "content": "<p>甲、乙兩個四角柱柱高相同，甲的底面積是 $24\\text{ cm}^2$，乙的底面積是 $40\\text{ cm}^2$，則甲與乙的體積比是？</p><p>A. $24\\colon 40$</p><p>B. $3\\colon 5$</p><p>C. $5\\colon 3$</p><p>D. $40\\colon 24$</p>",
+          "content": "<p>甲、乙兩個四角柱柱高相同，甲的底面積是 $24\\text{ cm}^2$，乙的底面積是 $40\\text{ cm}^2$，則甲與乙的體積比是？</p><p>A. $2\\colon 3$</p><p>B. $3\\colon 5$</p><p>C. $5\\colon 3$</p><p>D. $1\\colon 2$</p>",
           "answer": "B",
-          "explanation": "<p>柱高相同時，體積比 $=$ 底面積比（高約掉）。$24\\colon 40$ 同除以 $8$ 得 $\\mathbf{3\\colon 5}$。A 沒有約分（雖然也是對的比，但要化最簡），B 才是最簡整數比。答案 B。</p>"
+          "explanation": "<p>柱高相同時，體積比 $=$ 底面積比（高約掉）。$24\\colon 40$ 同除以 $8$ 得 $\\mathbf{3\\colon 5}$。C 是把甲、乙順序寫反了。答案 B。</p>"
         },
         {
           "id": "g6b_ch3_1_q51",
