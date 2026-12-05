@@ -152,9 +152,9 @@
           "id": "g6a_ch8_1_q13",
           "number": 13,
           "type": "single_choice",
-          "content": "<p>一段路程小明先用 $50\\text{ km/hr}$ 走了 $2$ 小時，再用 $80\\text{ km/hr}$ 走了 $3$ 小時，整段路的平均速率是多少？</p><p>A. $65\\text{ km/hr}$</p><p>B. $68\\text{ km/hr}$</p><p>C. $70\\text{ km/hr}$</p><p>D. $130\\text{ km/hr}$</p>",
-          "answer": "B",
-          "explanation": "<p>總路程 $= 50 \\times 2 + 80 \\times 3 = 100 + 240 = 340\\text{ km}$；總時間 $= 2 + 3 = 5\\text{ hr}$。<strong>平均速率 $=$ 總路程 $\\div$ 總時間 $= 340 \\div 5 = 68\\text{ km/hr}$</strong>（不是 $\\dfrac{50+80}{2}=65$，因為兩段時間不同要加權）。答案 B。</p>"
+          "content": "<p>一段路程小明先用 $50\\text{ km/hr}$ 走了 $2$ 小時，再用 $80\\text{ km/hr}$ 走了 $3$ 小時，整段路的平均速率是多少？</p><p>A. $68\\text{ km/hr}$</p><p>B. $65\\text{ km/hr}$</p><p>C. $70\\text{ km/hr}$</p><p>D. $130\\text{ km/hr}$</p>",
+          "answer": "A",
+          "explanation": "<p>總路程 $= 50 \\times 2 + 80 \\times 3 = 100 + 240 = 340\\text{ km}$；總時間 $= 2 + 3 = 5\\text{ hr}$。<strong>平均速率 $=$ 總路程 $\\div$ 總時間 $= 340 \\div 5 = 68\\text{ km/hr}$</strong>（不是 $\\dfrac{50+80}{2}=65$，因為兩段時間不同要加權）。答案 A。</p>"
         },
         {
           "id": "g6a_ch8_1_q14",
@@ -168,25 +168,25 @@
           "id": "g6a_ch8_1_q15",
           "number": 15,
           "type": "single_choice",
-          "content": "<p>火車甲以 $90\\text{ km/hr}$ 行駛，火車乙以 $60\\text{ km/hr}$ 行駛，兩列火車同時從同一地點往同方向開出，$2$ 小時後甲比乙多走多少公里？</p><p>A. $30\\text{ km}$</p><p>B. $60\\text{ km}$</p><p>C. $150\\text{ km}$</p><p>D. $300\\text{ km}$</p>",
-          "answer": "B",
-          "explanation": "<p>方法一（直接相減）：甲走 $90 \\times 2 = 180$、乙走 $60 \\times 2 = 120$，差 $180 - 120 = \\mathbf{60}\\text{ km}$。方法二（速率差）：每小時甲比乙多走 $90 - 60 = 30\\text{ km}$，$2$ 小時多走 $30 \\times 2 = 60\\text{ km}$。答案 B。</p>"
+          "content": "<p>火車甲以 $90\\text{ km/hr}$ 行駛，火車乙以 $60\\text{ km/hr}$ 行駛，兩列火車同時從同一地點往同方向開出，$2$ 小時後甲比乙多走多少公里？</p><p>A. $30\\text{ km}$</p><p>B. $300\\text{ km}$</p><p>C. $150\\text{ km}$</p><p>D. $60\\text{ km}$</p>",
+          "answer": "D",
+          "explanation": "<p>方法一（直接相減）：甲走 $90 \\times 2 = 180$、乙走 $60 \\times 2 = 120$，差 $180 - 120 = \\mathbf{60}\\text{ km}$。方法二（速率差）：每小時甲比乙多走 $90 - 60 = 30\\text{ km}$，$2$ 小時多走 $30 \\times 2 = 60\\text{ km}$。答案 D。</p>"
         },
         {
           "id": "g6a_ch8_1_q21",
           "number": 21,
           "type": "single_choice",
-          "content": "<p>每分鐘走 $80$ 公尺，走 $15$ 分鐘，共走多少公尺？</p><p>A. $95$</p><p>B. $1200$</p><p>C. $800$</p><p>D. $1500$</p>",
-          "answer": "B",
-          "explanation": "<p>路程 $=80\\times15=1200$ 公尺。答案 B。</p>"
+          "content": "<p>每分鐘走 $80$ 公尺，走 $15$ 分鐘，共走多少公尺？</p><p>A. $1200$</p><p>B. $95$</p><p>C. $800$</p><p>D. $1500$</p>",
+          "answer": "A",
+          "explanation": "<p>路程 $=80\\times15=1200$ 公尺。答案 A。</p>"
         },
         {
           "id": "g6a_ch8_1_q22",
           "number": 22,
           "type": "single_choice",
-          "content": "<p>$180$ 公里走了 $3$ 小時，平均速率是多少？</p><p>A. $30$ km/hr</p><p>B. $60$ km/hr</p><p>C. $90$ km/hr</p><p>D. $540$ km/hr</p>",
-          "answer": "B",
-          "explanation": "<p>速率 $=180\\div3=60$ km/hr。答案 B。</p>"
+          "content": "<p>$180$ 公里走了 $3$ 小時，平均速率是多少？</p><p>A. $30$ km/hr</p><p>B. $540$ km/hr</p><p>C. $90$ km/hr</p><p>D. $60$ km/hr</p>",
+          "answer": "D",
+          "explanation": "<p>速率 $=180\\div3=60$ km/hr。答案 D。</p>"
         },
         {
           "id": "g6a_ch8_1_q23",
@@ -200,9 +200,9 @@
           "id": "g6a_ch8_1_q24",
           "number": 24,
           "type": "single_choice",
-          "content": "<p>$36$ km/hr 等於多少 m/s？</p><p>A. $6$</p><p>B. $10$</p><p>C. $18$</p><p>D. $36$</p>",
-          "answer": "B",
-          "explanation": "<p>km/hr 換 m/s 除以 $3.6$，$36\\div3.6=10$。答案 B。</p>"
+          "content": "<p>$36$ km/hr 等於多少 m/s？</p><p>A. $10$</p><p>B. $6$</p><p>C. $18$</p><p>D. $36$</p>",
+          "answer": "A",
+          "explanation": "<p>km/hr 換 m/s 除以 $3.6$，$36\\div3.6=10$。答案 A。</p>"
         },
         {
           "id": "g6a_ch8_1_q25",
@@ -216,25 +216,25 @@
           "id": "g6a_ch8_1_q26",
           "number": 26,
           "type": "single_choice",
-          "content": "<p>兩地相距 $70$ km，甲 $8$ km/hr、乙 $6$ km/hr 相向而行，幾小時相遇？</p><p>A. $4$</p><p>B. $5$</p><p>C. $7$</p><p>D. $10$</p>",
-          "answer": "B",
-          "explanation": "<p>合速率 $=8+6=14$，時間 $=70\\div14=5$ 小時。答案 B。</p>"
+          "content": "<p>兩地相距 $70$ km，甲 $8$ km/hr、乙 $6$ km/hr 相向而行，幾小時相遇？</p><p>A. $4$</p><p>B. $10$</p><p>C. $7$</p><p>D. $5$</p>",
+          "answer": "D",
+          "explanation": "<p>合速率 $=8+6=14$，時間 $=70\\div14=5$ 小時。答案 D。</p>"
         },
         {
           "id": "g6a_ch8_1_q27",
           "number": 27,
           "type": "single_choice",
-          "content": "<p>快車 $90$ km/hr、慢車 $70$ km/hr，同向相距 $60$ km，快車幾小時追上？</p><p>A. $2$</p><p>B. $3$</p><p>C. $4$</p><p>D. $6$</p>",
-          "answer": "B",
-          "explanation": "<p>速率差 $=90-70=20$，時間 $=60\\div20=3$ 小時。答案 B。</p>"
+          "content": "<p>快車 $90$ km/hr、慢車 $70$ km/hr，同向相距 $60$ km，快車幾小時追上？</p><p>A. $3$</p><p>B. $2$</p><p>C. $4$</p><p>D. $6$</p>",
+          "answer": "A",
+          "explanation": "<p>速率差 $=90-70=20$，時間 $=60\\div20=3$ 小時。答案 A。</p>"
         },
         {
           "id": "g6a_ch8_1_q28",
           "number": 28,
           "type": "single_choice",
-          "content": "<p>去程 $40$ km 用 $1$ 小時，回程 $40$ km 用 $2$ 小時，平均速率是多少？</p><p>A. $20$ km/hr</p><p>B. $26\\dfrac{2}{3}$ km/hr</p><p>C. $30$ km/hr</p><p>D. $40$ km/hr</p>",
-          "answer": "B",
-          "explanation": "<p>總路程 $80$ km，總時間 $3$ hr，平均速率 $=80\\div3=26\\dfrac{2}{3}$ km/hr。答案 B。</p>"
+          "content": "<p>去程 $40$ km 用 $1$ 小時，回程 $40$ km 用 $2$ 小時，平均速率是多少？</p><p>A. $20$ km/hr</p><p>B. $40$ km/hr</p><p>C. $30$ km/hr</p><p>D. $26\\dfrac{2}{3}$ km/hr</p>",
+          "answer": "D",
+          "explanation": "<p>總路程 $80$ km，總時間 $3$ hr，平均速率 $=80\\div3=26\\dfrac{2}{3}$ km/hr。答案 D。</p>"
         },
         {
           "id": "g6a_ch8_1_q29",
