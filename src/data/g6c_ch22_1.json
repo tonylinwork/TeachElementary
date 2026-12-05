@@ -12,7 +12,7 @@
           "type": "true_false",
           "content": "<p>沿一條直線對折後兩側能完全重合的圖形稱為線對稱圖形，這條直線稱為對稱軸。</p>",
           "answer": "○",
-          "explanation": "<p>正確。這就是「線對稱圖形」的定義。對稱軸把圖形分成形狀大小完全相同的兩半，對應點到對稱軸的距離相等，連線且垂直於對稱軸。</p>"
+          "explanation": "<p>正確。這就是「線對稱圖形」的定義。對稱軸把圖形分成形狀大小完全相同的兩半，對應點到對稱軸的距離相等，且對應點的連線垂直於對稱軸。</p>"
         },
         {
           "id": "g6c_ch22_1_q2",
@@ -52,7 +52,7 @@
           "type": "true_false",
           "content": "<p>正五邊形有 $5$ 條對稱軸。</p>",
           "answer": "○",
-          "explanation": "<p>正 $n$ 邊形有 $n$ 條對稱軸，所以正五邊形有 $5$ 條對稱軸。每一條對稱軸都會通過一個頂點和對邊的中點。</p>"
+          "explanation": "<p>正確。正 $n$ 邊形有 $n$ 條對稱軸，所以正五邊形有 $5$ 條對稱軸。每一條對稱軸都會通過一個頂點和對邊的中點。</p>"
         },
         {
           "id": "g6c_ch22_1_q17",
@@ -112,9 +112,9 @@
           "id": "g6c_ch22_1_q8",
           "number": 8,
           "type": "single_choice",
-          "content": "<p>下列英文字母中，哪一個<strong>不是</strong>線對稱圖形？</p><p>A. $A$</p><p>B. $F$</p><p>C. $M$</p><p>D. $T$</p>",
+          "content": "<p>下列英文字母中，哪一個<strong>不是</strong>線對稱圖形？</p><p>A. $\\mathrm{A}$</p><p>B. $\\mathrm{F}$</p><p>C. $\\mathrm{M}$</p><p>D. $\\mathrm{T}$</p>",
           "answer": "B",
-          "explanation": "<p>$A$、$M$、$T$ 都有<strong>垂直對稱軸</strong>（左右對稱）。$F$ 沒有任何方向能對折重合（上下不對稱、左右也不對稱），所以<strong>不是</strong>線對稱圖形。答案 B。</p>"
+          "explanation": "<p>$\\mathrm{A}$、$\\mathrm{M}$、$\\mathrm{T}$ 都有<strong>垂直對稱軸</strong>（左右對稱）。$\\mathrm{F}$ 沒有任何方向能對折重合（上下不對稱、左右也不對稱），所以<strong>不是</strong>線對稱圖形。答案 B。</p>"
         },
         {
           "id": "g6c_ch22_1_q9",
@@ -160,7 +160,7 @@
           "id": "g6c_ch22_1_q14",
           "number": 14,
           "type": "single_choice",
-          "content": "<p>$\\triangle ABC \\cong \\triangle DEF$，邊 $\\overline{BC}$ 對應的邊是？</p><p>A. $\\overline{DE}$</p><p>B. $\\overline{EF}$</p><p>C. $\\overline{DF}$</p><p>D. $\\overline{FE}$</p>",
+          "content": "<p>$\\triangle ABC \\cong \\triangle DEF$，邊 $\\overline{BC}$ 對應的邊是？</p><p>A. $\\overline{DE}$</p><p>B. $\\overline{EF}$</p><p>C. $\\overline{DF}$</p><p>D. 不能確定</p>",
           "answer": "B",
           "explanation": "<p>依字母順序對應：$A \\leftrightarrow D$、$B \\leftrightarrow E$、$C \\leftrightarrow F$。$\\overline{BC}$ 由 $B$、$C$ 組成，對應頂點是 $E$、$F$，所以對應邊是 $\\mathbf{\\overline{EF}}$。答案 B。</p>"
         },
@@ -232,9 +232,9 @@
           "id": "g6c_ch22_1_q28",
           "number": 28,
           "type": "single_choice",
-          "content": "<p>下列哪一個字母通常有水平對稱軸？</p><p>A. $F$</p><p>B. $C$</p><p>C. $T$</p><p>D. $L$</p>",
+          "content": "<p>下列哪一個字母通常有水平對稱軸？</p><p>A. $\\mathrm{F}$</p><p>B. $\\mathrm{C}$</p><p>C. $\\mathrm{T}$</p><p>D. $\\mathrm{L}$</p>",
           "answer": "B",
-          "explanation": "<p>以一般印刷大寫字母觀察，$C$ 上下可以對折重合，有水平對稱軸；$F$ 上下不對稱、左右也不對稱，沒有任何對稱軸；$T$ 通常是垂直對稱（左右對折）；$L$ 沒有對稱軸。答案 B。</p>"
+          "explanation": "<p>以一般印刷大寫字母觀察，$\\mathrm{C}$ 上下可以對折重合，有水平對稱軸；$\\mathrm{F}$ 上下不對稱、左右也不對稱，沒有任何對稱軸；$\\mathrm{T}$ 通常是垂直對稱（左右對折）；$\\mathrm{L}$ 沒有對稱軸。答案 B。</p>"
         },
         {
           "id": "g6c_ch22_1_q29",
