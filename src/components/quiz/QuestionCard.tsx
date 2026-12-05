@@ -136,6 +136,12 @@ export function QuestionCard({ question, chapterId, onAnswer, onUpdateQuestion, 
     const isSingleChoice = type === 'single_choice';
     const isMultiChoice = type === 'multi_choice';
     const isFillIn = !isTrueFalse && !isSingleChoice && !isMultiChoice;
+    // Only show buttons for options that exist in the question ("A. …" / "E．…"); fall back to A–E
+    const foundLetters = ['A', 'B', 'C', 'D', 'E'].filter(l =>
+        new RegExp(`(^|>|\\s)${l}\\s*[.．、]`).test(question.content || '')
+    );
+    const optionLetters = foundLetters.length >= 2 ? foundLetters : ['A', 'B', 'C', 'D', 'E'];
+    const optionGridCols = optionLetters.length === 4 ? 'grid-cols-4' : 'grid-cols-5';
 
     const handleMultiChoiceToggle = (opt: string) => {
         setUserAnswer(prev => {
@@ -367,8 +373,8 @@ export function QuestionCard({ question, chapterId, onAnswer, onUpdateQuestion, 
                                 )}
 
                                 {(isSingleChoice) && (
-                                    <div className="grid grid-cols-5 gap-2 sm:gap-4">
-                                        {['A', 'B', 'C', 'D', 'E'].map(opt => (
+                                    <div className={cn("grid gap-2 sm:gap-4", optionGridCols)}>
+                                        {optionLetters.map(opt => (
                                             <button
                                                 key={opt}
                                                 onClick={() => {
@@ -399,8 +405,8 @@ export function QuestionCard({ question, chapterId, onAnswer, onUpdateQuestion, 
                                 )}
 
                                 {(isMultiChoice) && (
-                                    <div className="grid grid-cols-5 gap-2 sm:gap-4">
-                                        {['A', 'B', 'C', 'D', 'E'].map(opt => {
+                                    <div className={cn("grid gap-2 sm:gap-4", optionGridCols)}>
+                                        {optionLetters.map(opt => {
                                             const isSelected = userAnswer.includes(opt);
                                             return (
                                                 <button
